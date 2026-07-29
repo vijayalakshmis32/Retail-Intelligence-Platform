@@ -1,9 +1,9 @@
 import Sidebar from "./components/Sidebar";
 
 import Home from "./pages/Home";
-import Products from "./pages/Products";
+import Stocks from "./pages/Stocks";
 import Sales from "./pages/Sales";
-import Insights from "./pages/Insights";
+import Analytics from "./pages/Analytics";
 import Settings from "./pages/Settings";
 
 import {
@@ -11,6 +11,7 @@ import {
     Routes,
     Route
 } from "react-router-dom";
+
 
 function App() {
 
@@ -27,8 +28,8 @@ function App() {
                     <Route path="/" element={<Home />} />
 
                     <Route
-                        path="/products"
-                        element={<Products />}
+                        path="/stocks"
+                        element={<Stocks />}
                     />
 
                     <Route
@@ -37,8 +38,8 @@ function App() {
                     />
 
                     <Route
-                        path="/insights"
-                        element={<Insights/>}
+                        path="/analytics"
+                        element={<Analytics/>}
                     />
 
                     <Route
